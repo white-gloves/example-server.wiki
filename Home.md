@@ -1,3 +1,3 @@
 Welcome to the example-server wiki!
 
-Server Access URL: http://1.128.110.155:8080/capabilities
+Server Access URL: http://172.20.10.3:8080/capabilities
